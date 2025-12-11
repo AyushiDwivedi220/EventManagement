@@ -132,4 +132,5 @@ dmypy.json
 .vscode
 
 # Media files
-media/
+media/venv311/
+venv/
